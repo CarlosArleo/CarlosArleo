@@ -4,6 +4,7 @@ Architect and researcher, and founder of Localis. I build tools that help people
 
 ## Work
 
+* [**hedgerow**](https://kfl-weekly-prod.fly.dev/): a free local food map for Kirklees, kept up to date by the producers themselves, with consent and privacy built in. A four-week pilot starts in January 2027.
 * [**Epistemic Enclousure Thesis**](https://epistemic-atlas-private.vercel.app): A public map that brings together housing affordability, tenure and age, Green Belt allocations, farmland grade and access to green space
 * [**Your Planning Voice**](https://yourplanningvoice.com/landing): helps community groups draft planning objections grounded in planning policy.
 * [**Darwinian Novelty Indicator**](https://dni-5-0-functions.vercel.app/dni): assesses how novel a piece of research is by comparing it with retrieved prior work.
